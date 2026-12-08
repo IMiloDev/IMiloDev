@@ -1,4 +1,4 @@
-Yo
+![Facing](https://raw.githubusercontent.com/IMiloDev/IMiloDev/main/Facing.gif)
 
 <!--
 **IMiloDev/IMiloDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
