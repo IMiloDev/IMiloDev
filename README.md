@@ -1,9 +1,7 @@
 <div align="center">
-![Banner](banner.gif)
----
-## Milo
+Milo
 
-_<p style="color: gray;"><i>Texto menos opaco y en cursiva</i></p>_
+<p style="color: gray;"><i>"Just a dumbass who like creating things."</i></p>
 
 </div>
 
