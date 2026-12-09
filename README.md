@@ -1,7 +1,8 @@
+<h1 align="center"><b>MiloDev</b></h1>
 <div align="center">
-Milo
+<b>I need a charge</b>
 
-<p style="color: gray;"><i>"Just a dumbass who like creating things."</i></p>
+<sub>"Just a dumbass who loves creating things."</sub>
 
 </div>
 
